@@ -130,6 +130,18 @@ export default function Chrome({ children }: { children: React.ReactNode }) {
               : "This platform explicitly rejects ethnic-superiority and conspiratorial framings. All cases here are presented through institutions, incentives, and history — not biology or essentialized group traits."}
           </div>
           <div className="flex flex-wrap gap-x-5 gap-y-2 md:justify-end">
+            <a href="https://psyverse.fun/pay?src=survival-intelligence" className="hover:text-[var(--accent)]" target="_blank" rel="noopener noreferrer">
+              {lang === "zh" ? "《现实主权》(¥99/¥199)" : "Reality Sovereignty ($29/$49)"}
+            </a>
+            <a href="https://sovereign-ai.psyverse.fun/?src=survival-intelligence" className="hover:text-[var(--accent)]" target="_blank" rel="noopener noreferrer">
+              {lang === "zh" ? "77 套 AI 源码 ($59)" : "77 AI Kits ($59)"}
+            </a>
+            <a href="https://ai-for-money.psyverse.fun/?src=survival-intelligence" className="hover:text-[var(--accent)]" target="_blank" rel="noopener noreferrer">
+              {lang === "zh" ? "AI 搞钱配方" : "AI for Money"}
+            </a>
+            <a href="https://psyverse.fun/payment?src=survival-intelligence" className="hover:text-[var(--accent)]" target="_blank" rel="noopener noreferrer">
+              {lang === "zh" ? "统一收款" : "Payment"}
+            </a>
             <Link href="/method" className="hover:text-[var(--accent)]">
               {lang === "zh" ? "方法论与守则" : "Method & guardrails"}
             </Link>

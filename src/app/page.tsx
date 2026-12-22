@@ -207,6 +207,79 @@ export default function Home() {
           </Link>
         </div>
       </section>
+
+      {/* PORTABLE SOVEREIGN INFRASTRUCTURE */}
+      <section className="border-t border-[var(--rule)] bg-[var(--bg-alt)]/50">
+        <div className="max-w-6xl mx-auto px-4 md:px-8 py-16 md:py-24">
+          <div className="max-w-3xl mb-10">
+            <div className="font-body text-[10px] tracking-[0.3em] uppercase text-[var(--accent)] mb-3">
+              {lang === "zh" ? "可携制度 · PORTABLE INFRASTRUCTURE" : "PORTABLE INSTITUTIONS · EXECUTION STACK"}
+            </div>
+            <h2 className="font-display text-3xl md:text-5xl leading-tight">
+              {lang === "zh"
+                ? "没有自有基础设施，再强的个体也会被平台抽成与封号淘汰。"
+                : "Without owned rails, even resilient builders bleed 10% to platform lock-in."}
+            </h2>
+            <p className="mt-4 font-body text-sm md:text-base text-[var(--ink-soft)] leading-relaxed">
+              {lang === "zh"
+                ? "依赖单点租借平台每周会损失 20 小时与 $1,663 分散订阅费。经过 29 天实测 80 套在线 MCP 与 x402 工具，但是大多数创作者仍然缺少可携收款与算力制度，因此我们把全套体系压缩为两条直连路径。"
+                : "Relying on rented platforms costs 20+ hours a week and $1,663/mo in fragmented subscriptions. After 29 days testing 80 live MCP & x402 services, however, most indie builders still lack portable payment and execution rails — so we packaged two sovereign paths."}
+            </p>
+          </div>
+          <div className="grid md:grid-cols-2 gap-6">
+            <a
+              href="https://psyverse.fun/pay?src=survival-intelligence"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group block border border-[var(--accent)]/50 bg-[var(--bg)] p-7 hover:border-[var(--accent)] transition-colors"
+            >
+              <div className="font-body text-[10px] tracking-[0.26em] uppercase text-[var(--accent)] mb-2">
+                {lang === "zh" ? "五卷全集 · ¥99 / ¥199 · 1v1 ¥2,999" : "Master Edition · $29 / $49 · 1v1 $499"}
+              </div>
+              <h3 className="font-display text-2xl md:text-3xl leading-tight group-hover:text-[var(--accent)] transition-colors">
+                {lang === "zh" ? "《现实主权：一人工业联合体》" : "Reality Sovereignty"}
+              </h3>
+              <p className="mt-3 font-body text-sm text-[var(--ink-soft)] leading-relaxed">
+                {lang === "zh"
+                  ? "18 万字五卷本实践论 + 离线交互 Web-Book + Obsidian 双链知识库，面向个人工业联合体与硅基智能体架构。"
+                  : "180,000-word 5-volume treatise + offline Web-Book + Obsidian dual-link vault for building an autonomous, portable operation."}
+              </p>
+              <div className="mt-5 font-body text-xs tracking-[0.18em] uppercase text-[var(--accent)]">
+                {lang === "zh" ? "前往数字自贩机解锁 →" : "Unlock via psyverse.fun/pay →"}
+              </div>
+            </a>
+            <a
+              href="https://sovereign-ai.psyverse.fun/?src=survival-intelligence"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group block border border-[var(--rule)] bg-[var(--bg)] p-7 hover:border-[var(--accent)] transition-colors"
+            >
+              <div className="font-body text-[10px] tracking-[0.26em] uppercase text-[var(--ink-soft)] mb-2">
+                {lang === "zh" ? "生产级套件 · $59 打包（单买 $1,663）" : "Production Bundle · $59 vs $1,663"}
+              </div>
+              <h3 className="font-display text-2xl md:text-3xl leading-tight group-hover:text-[var(--accent)] transition-colors">
+                {lang === "zh" ? "Sovereign AI Hub（79 工具 · 77 源码包）" : "Sovereign AI Hub (79 Tools · 77 Kits)"}
+              </h3>
+              <p className="mt-3 font-body text-sm text-[var(--ink-soft)] leading-relaxed">
+                {lang === "zh"
+                  ? "79 款在线 Base USDC x402 API 与 MCP 端点 + 77 套自托管 Node/CLI 源码包，支持 5 链 USDC/USDT 验签，零平台抽成。"
+                  : "79 live Base USDC x402 APIs & MCP endpoints plus 77 self-hosted Node/CLI kits with 5-chain USDC/USDT verification."}
+              </p>
+              <div className="mt-5 font-body text-xs tracking-[0.18em] uppercase text-[var(--ink)] group-hover:text-[var(--accent)]">
+                {lang === "zh" ? "进入 Sovereign AI Hub →" : "Open Sovereign AI Hub →"}
+              </div>
+            </a>
+          </div>
+          <div className="mt-6 flex flex-wrap gap-6 font-body text-xs tracking-[0.16em] uppercase text-[var(--ink-soft)]">
+            <a href="https://ai-for-money.psyverse.fun/?src=survival-intelligence" target="_blank" rel="noopener noreferrer" className="hover:text-[var(--accent)] transition-colors">
+              {lang === "zh" ? "AI 搞钱实战配方库 ↗" : "AI for Money Playbooks ↗"}
+            </a>
+            <a href="https://psyverse.fun/payment?src=survival-intelligence" target="_blank" rel="noopener noreferrer" className="hover:text-[var(--accent)] transition-colors">
+              {lang === "zh" ? "微信 · 支付宝 · Base USDC · PayPal ↗" : "WeChat · Alipay · Base USDC · PayPal ↗"}
+            </a>
+          </div>
+        </div>
+      </section>
     </>
   );
 }
